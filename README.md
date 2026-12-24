@@ -1,2 +1,5 @@
-# codeaibc-rehmankhalilullah1-growrank
-GrowRank by Rehman Khalilullah
+# GrowRank
+
+Built by **Rehman Khalilullah** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/rehmankhalilullah1/growrank/
